@@ -215,6 +215,7 @@ void loop() {
         off = !off;
         
         if (off) {
+          // pure white and off toggle with each input
           
           digitalWrite(A1, LOW);
           digitalWrite(A2, LOW);
