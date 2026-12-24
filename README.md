@@ -1,12 +1,13 @@
-# arduinouno-2WD-RC-car
+# arduinouno-2WD-RC-buggy
 
-Bluetooth-controlled 2WD RC car integrating the Arduino Uno with a HM-10 bluetooth module and . Features bidirectional motor control, smooth differential drive steering and eight LEDs (including two RGD braking lights)
+A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontroller
 
 ## Features
 
-- Bidirectional drive control for 3 DC motors; steering control for a 4th motor
-- TB6612FNG dual motor driver provides control for the Arduino UNO
-- RGB braking light
-- Musical buzzer with 3 programmed songs; a controller button cycles between the melodies
-- Nintendo Joy-Con provides wireless Bluetooth control
-- Rechargeable 9 V battery supply
+- Bidirectional drive control for 2 DC motors; differential (tank) drive steering with both pivot and gradual turning capability
+- TB6612FNG driver board provides dual motor control for the Arduino UNO
+- 2 RGB braking lights which change color depending on the control input, which can also be toggled all off/on (for pure white)
+- 1 blue overhead LED, 1 white rear central LED, and 4 frontal headlights (2 white, 2 blue) with enough power to illuminate surfaces over 3 m away
+- Detachable frontal wooden delivery basket (3 x 3 x 3 cm) for carry
+- "Arduino Control RC" app on an Android smartphone provides wireless Bluetooth control
+- 6 V battery supply
