@@ -58,9 +58,11 @@ void MoveForward(){
   digitalWrite(AIN2, HIGH);
   digitalWrite(BIN1, LOW);
   digitalWrite(BIN2, HIGH);
+// PURPLE
   digitalWrite(A1, HIGH);
   digitalWrite(A2, LOW);
   digitalWrite(A3, HIGH);
+    
   analogWrite(PWMA, 125); //Right
   analogWrite(PWMB, 125); //Left
 }
@@ -71,9 +73,11 @@ void TiltRight(){
   digitalWrite(AIN2, HIGH);
   digitalWrite(BIN1, LOW);
   digitalWrite(BIN2, HIGH);
+// GREEN
   digitalWrite(A1, LOW);
   digitalWrite(A2, HIGH);
   digitalWrite(A3, LOW);
+  
   analogWrite(PWMA, 90); //Right
   analogWrite(PWMB, 125); //Left
 }
@@ -84,9 +88,11 @@ void TiltLeft(){
   digitalWrite(AIN2, HIGH);
   digitalWrite(BIN1, LOW);
   digitalWrite(BIN2, HIGH);
+// GREEN
   digitalWrite(A1, LOW);
   digitalWrite(A2, HIGH);
   digitalWrite(A3, LOW);
+  
   analogWrite(PWMA, 125); //Right
   analogWrite(PWMB, 90); //Left
 }
@@ -97,21 +103,25 @@ void MoveLeft(){
   digitalWrite(AIN1, LOW);
   digitalWrite(BIN2, LOW);
   digitalWrite(BIN1, HIGH);
+// CYAN
   digitalWrite(A1, LOW);
   digitalWrite(A2, HIGH);
   digitalWrite(A3, HIGH);
+  
   analogWrite(PWMA, 125);
   analogWrite(PWMB, 125);
 }
 void MoveRight(){
-// Left direction
+// Right direction
   digitalWrite(AIN2, LOW);
   digitalWrite(AIN1, HIGH);
   digitalWrite(BIN2, HIGH);
   digitalWrite(BIN1, LOW);
+// CYAN
   digitalWrite(A1, LOW);
   digitalWrite(A2, HIGH);
   digitalWrite(A3, HIGH);
+  
   analogWrite(PWMA, 125);
   analogWrite(PWMB, 125);
 }
@@ -121,6 +131,7 @@ void MoveBackward(){
   digitalWrite(AIN1, HIGH);
   digitalWrite(BIN2, LOW);
   digitalWrite(BIN1, HIGH);
+// RED
   digitalWrite(A1, HIGH);
   digitalWrite(A2, LOW);
   digitalWrite(A3, LOW);
@@ -133,7 +144,7 @@ void Stop(){
   digitalWrite(AIN2, LOW);
   digitalWrite(BIN1, LOW);
   digitalWrite(BIN2, LOW);
-  
+
   analogWrite(PWMA, 0);  
   analogWrite(PWMB, 0);  
 }
@@ -225,14 +236,17 @@ void loop() {
   }
 
   if (stopped){
+    // AMBIENT RAINBOW
     rainbow();
+    
   }
  
 
 }  
   
 
-  // Rainbow code for rgb leds
+
+// Rainbow function
 void rainbow(){
   
   
