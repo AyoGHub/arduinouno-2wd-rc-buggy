@@ -1,4 +1,4 @@
-# arduinouno-2WD-RC-buggy
+# Arduino Uno Bluetooth 2WD RC Buggy
 
 A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontroller
 
