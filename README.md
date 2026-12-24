@@ -6,8 +6,12 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 
 - Bidirectional drive control for 2 DC motors; differential (tank) drive steering with both pivot and gradual turning capability
 - TB6612FNG driver board provides dual motor control for the Arduino UNO
-- 2 RGB braking lights which change color depending on the control input, which can also be toggled all off/on (for pure white)
+- 2 RGB braking lights that change color depending on the control input, which can also be toggled all off/on (for pure white)
 - 1 blue overhead LED, 1 white rear central LED, and 4 frontal headlights (2 white, 2 blue) with enough power to illuminate surfaces over 3 m away
-- Detachable frontal wooden delivery basket (3 x 3 x 3 cm) for carry
-- "Arduino Control RC" app on an Android smartphone provides wireless Bluetooth control
+- Detachable frontal wooden delivery basket (3 x 3 x 3 cm) for carrying small loads
+- "Arduino Control RC" app on an Android smartphone provides wireless Bluetooth control with the integrated HM-10 module.
+- 6 V battery supply
+
+## Hardware
+
 - 6 V battery supply
