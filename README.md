@@ -14,16 +14,22 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 
 ## Hardware
 
-
 - Arduino Uno
 - 2 DC motors
 - 2 rear drive wheels + tires
+- Plastic chassis and cardboard shell
 - 1 front caster wheel
-- 
+- Breadboard
 - Battery holder
 - 4 x 1.5 V AA batteries
 - TB6612FNG driver board
 - 2 RGB LEDs
 - 3 blue LEDs
 - 3 white LEDs
+- Jumper wires
+- HM-10 Bluetooth module
+
+## System Design, Wiring and Power
+
+- The Arduino Uno is powered via jumper wires from its VIN GPIO pin through a 6 V source (4 1.5 V AA batteries connected in series with a battery holder) to an onboard 5 V voltage regulator, which safely drops the voltage through the microcontroller to ground.
 - 
