@@ -35,4 +35,4 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - The TB6612FNG driver connects to the 2 DC motors and microcontroller, with its high-voltage pins carefully isolated from the logic pins to prevent shorts
 - The HM-10 communicates with the Arduino Uno using jumper wires between RX and TX pins. It provides the wireless connection between the microcontroller and smartphone using BLE. Because its logic was designed for 3.3 V signals instead of 5 V, the circuit required a voltage divider (1k & 2k for a 2/3 divider) on the Arduino's TX signal
 - Most of the breadboard was utilized during circuit assembly due to its size limitation (170 points), so the wires were kept as short as possible to save space.
-- All LEDs had current-limiting resistors in series to prevent burnouts. The blue 
+- All LEDs had current-limiting resistors in series to prevent burnouts. Pins A0, 13, and VIN were used, with the LEDs in parallel so they all had enough voltage to light up. 
