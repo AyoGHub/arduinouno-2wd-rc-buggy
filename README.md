@@ -35,4 +35,19 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - The TB6612FNG driver connects to the 2 DC motors and microcontroller, with its high-voltage pins carefully isolated from the logic pins to prevent shorts
 - The HM-10 communicates with the Arduino Uno using jumper wires between RX and TX pins. It provides the wireless connection between the microcontroller and smartphone using BLE. Because its logic was designed for 3.3 V signals instead of 5 V, the circuit required a voltage divider (1k & 2k for a 2/3 divider) on the Arduino's TX signal
 - Most of the breadboard was utilized during circuit assembly due to its size limitation (170 points), so the wires were kept as short as possible to save space.
-- All LEDs had current-limiting resistors in series to prevent burnouts. Pins A0, 13, and VIN were used, with the LEDs in parallel so they all had enough voltage to light up. 
+- All LEDs had current-limiting resistors in series to prevent burnouts. The RGB LEDs were connected to pins A1, A2, and A3. The others used pins A0, 13, and VIN, with the different types in parallel so they all had enough voltage to light up. 
+
+
+## Controls
+
+- Holding the phone horizontally, on the Arduino Control RC app, I mapped the emulated PlayStation controller so the right joystick steers and drives the buggy simultaneously
+- 8 directional inputs possible on the right joystick, with 7 modes of control: Forward, Backwards, Left, Right, Left Tilt, Right Tilt, and Stop (no direction). The joystick smoothly transitions between states for fluid handling
+- With the left joystick, the RGB LEDs can be toggled into an off or pure white state using any direction
+- The RGB LEDs indicate the modes of operation, so the user always knows what input they send to the buggy while steering
+- 
+- ## Code and Development (Arduino IDE)
+
+- "buggy.ino" is the C++ program running on the Arduino Uno, available in [`buggy.ino`](buggy.ino)
+- The program reads the BLE inputs sent to the Arduino through the HM-10 and maps them to the rear lights and motor driver output (using PWM)
+-  
+- It uses Arduino GPIO outputs to control the driver, RGB LEDs, and motors
