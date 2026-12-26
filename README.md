@@ -31,5 +31,8 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 
 ## System Design, Wiring and Power
 
-- The Arduino Uno is powered via jumper wires from its VIN GPIO pin through a 6 V source (4 1.5 V AA batteries connected in series with a battery holder) to an onboard 5 V voltage regulator, which safely drops the voltage through the microcontroller to ground.
-- 
+- The Arduino Uno is powered via jumper wires from its VIN GPIO pin through a 6 V source (4 1.5 V AA batteries connected in series with a battery holder) to an onboard 5 V voltage regulator, which safely drops the voltage through the microcontroller to ground
+- The TB6612FNG driver connects to the 2 DC motors and microcontroller, with its high-voltage pins carefully isolated from the logic pins to prevent shorts
+- The HM-10 communicates with the Arduino Uno using jumper wires between RX and TX pins. It provides the wireless connection between the microcontroller and smartphone using BLE. Because its logic was designed for 3.3 V signals instead of 5 V, the circuit required a voltage divider (1k & 2k for a 2/3 divider) on the Arduino's TX signal
+- Most of the breadboard was utilized during circuit assembly due to its size limitation (170 points), so the wires were kept as short as possible to save space.
+- All LEDs had current-limiting resistors in series to prevent burnouts. The blue 
