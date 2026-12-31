@@ -59,7 +59,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 ## Code and Development (Arduino IDE)
 
 - "buggy.ino" is the C++ program running on the Arduino Uno, available in [`buggy.ino`](buggy.ino)
-- The program reads the BLE inputs sent to the Arduino through the HM-10 and maps them to the rear lights (digitalWrite) and motor driver output (using analogWrite)
+- The program reads the BLE inputs sent to the Arduino through the HM-10 and maps them to the rear lights (digitalWrite) and motor driver output (digitalWrite for logic and analogWrite for PWM)
 - It uses Arduino GPIO pins to control the driver, RGB LEDs, Bluetooth module, and motors
 
 ## Photos/Demo
