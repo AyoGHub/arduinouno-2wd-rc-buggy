@@ -55,7 +55,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - 8 directional inputs are possible on the right joystick, with 7 modes of control: Forward, Backwards, Left, Right, Left Tilt, Right Tilt, and Stop (no direction). The joystick smoothly transitions between states for fluid handling
 - With the left joystick, the RGB LEDs can be toggled into an off or pure white state using any direction
 - The RGB LEDs indicate modes of operation, so the user knows what inputs they send to the buggy while steering
-- 
+  
 - ## Code and Development (Arduino IDE)
 
 - "buggy.ino" is the C++ program running on the Arduino Uno, available in [`buggy.ino`](buggy.ino)
