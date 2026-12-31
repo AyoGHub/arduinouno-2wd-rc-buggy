@@ -5,7 +5,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 ## Features
 
 - Bidirectional drive control for 2 DC motors; differential (tank) drive steering with both pivot and gradual turning capability
-- TB6612FNG driver board provides dual motor control for the Arduino UNO
+- TB6612FNG driver board provides dual motor control for the Arduino Uno
 - 2 rear RGB indicator lights that change color depending on the control input, which can also be toggled off or on (+ pure white and ambient rainbow states)
 - 1 blue overhead LED, 1 white rear central LED, and 4 frontal headlights (2 white, 2 blue) with enough power to illuminate surfaces over 3 m away
 - Detachable frontal wooden delivery basket (3 x 3 x 3 cm) for carrying small loads (see [`buggy_carrying_load.jpg`](buggy_carrying_load.jpg))
