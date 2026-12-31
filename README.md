@@ -19,7 +19,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - 2 rear drive wheels + tires
 - Plastic chassis and cardboard hardcover shell
 - 1 front caster wheel
-- Breadboard
+- 170-point breadboard
 - Battery holder
 - 4 x 1.5 V AA batteries
 - TB6612FNG driver board
