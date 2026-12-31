@@ -17,7 +17,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - Arduino Uno
 - 2 DC motors
 - 2 rear drive wheels + tires
-- Plastic chassis and cardboard shell
+- Plastic chassis and cardboard hardcover shell
 - 1 front caster wheel
 - Breadboard
 - Battery holder
@@ -41,13 +41,18 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 ## Controls
 
 - Holding the phone horizontally, on the Arduino Control RC app, I mapped the emulated PlayStation controller so the right joystick steers and drives the buggy simultaneously
-- 8 directional inputs possible on the right joystick, with 7 modes of control: Forward, Backwards, Left, Right, Left Tilt, Right Tilt, and Stop (no direction). The joystick smoothly transitions between states for fluid handling
+- 8 directional inputs are possible on the right joystick, with 7 modes of control: Forward, Backwards, Left, Right, Left Tilt, Right Tilt, and Stop (no direction). The joystick smoothly transitions between states for fluid handling
 - With the left joystick, the RGB LEDs can be toggled into an off or pure white state using any direction
-- The RGB LEDs indicate the modes of operation, so the user always knows what input they send to the buggy while steering
+- The RGB LEDs indicate modes of operation, so the user knows what inputs they send to the buggy while steering
 - 
 - ## Code and Development (Arduino IDE)
 
 - "buggy.ino" is the C++ program running on the Arduino Uno, available in [`buggy.ino`](buggy.ino)
 - The program reads the BLE inputs sent to the Arduino through the HM-10 and maps them to the rear lights and motor driver output (using PWM)
--  
-- It uses Arduino GPIO outputs to control the driver, RGB LEDs, and motors
+- It uses Arduino GPIO pins to control the driver, RGB LEDs, Bluetooth module, and motors
+
+## Photos/Demo
+
+- All relevant photos are in this repository
+
+A demo is available to watch using the link below:
