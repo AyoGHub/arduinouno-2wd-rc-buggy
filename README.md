@@ -72,6 +72,6 @@ A demo is available to watch using the link below:
 ## Experience Gained
 
 - A deeper understanding of motor control and power conservation through PWM calibration
-- Integrating a Bluetooth module with a microcontroller
-- Developing C++ code to send Bluetooth commands between devices
+- Integrating a Bluetooth module with a microcontroller to send Bluetooth commands between devices
+- Developing C++ code that provides functionality for the 2 RGB LEDs
   
