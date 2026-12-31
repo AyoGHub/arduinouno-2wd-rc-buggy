@@ -14,20 +14,30 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 
 ## Hardware
 
-- Arduino Uno
-- 2 DC motors
-- 2 rear drive wheels + tires
-- Plastic chassis and cardboard hardcover shell
-- 1 front caster wheel
-- 170-point breadboard
-- Battery holder
-- 4 x 1.5 V AA batteries
-- TB6612FNG driver board
-- 2 RGB LEDs
-- 3 blue LEDs
-- 3 white LEDs
+- 1x Chassis
+- 2x DC motors
+- 1x Arduino Uno
+- 1x Motor driver (TB6612FNG)
+- 4x Spacers
+- 1x Screw terminal
+- 2x Wheels + Tires
+- 1x HM-10 Bluetooth module
+- 1x 170-point breadboard
+- 6x M3*30 Screws
+- 6x M3*8 Screws
+- 8x M3 Nuts
+- 1x Switch
+- 4x Fasteners
+- 4x L12 Spacers
+- 1x Hammer caster
+- 1x Battery box
+- 4x 1.5 V AA batteries
+- 2x RGB LEDs
+- 3x blue LEDs
+- 3x white LEDs
+- 1x Wooden delivery basket (3 x 3 x 3 cm)
 - Jumper wires
-- HM-10 Bluetooth module
+
 
 ## System Design, Wiring and Power
 
@@ -55,5 +65,6 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 ## Photos/Demo
 
 - All relevant photos are in this repository
-
+- This buggy competed against at least 16 others in a soccer/football tournament-style event and came 1st
 A demo is available to watch using the link below:
+https://www.youtube.com/shorts/qMI9LF7b580
