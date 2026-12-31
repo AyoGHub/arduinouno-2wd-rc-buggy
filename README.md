@@ -8,7 +8,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - TB6612FNG driver board provides dual motor control for the Arduino UNO
 - 2 rear RGB indicator lights that change color depending on the control input, which can also be toggled off or on (+ pure white and ambient rainbow states)
 - 1 blue overhead LED, 1 white rear central LED, and 4 frontal headlights (2 white, 2 blue) with enough power to illuminate surfaces over 3 m away
-- Detachable frontal wooden delivery basket (3 x 3 x 3 cm) for carrying small loads
+- Detachable frontal wooden delivery basket (3 x 3 x 3 cm) for carrying small loads (see [`buggy_carrying_load.jpg`](buggy_carrying_load.jpg))
 - "Arduino Control RC" app on an Android smartphone provides wireless Bluetooth control with the integrated HM-10 module
 - 6 V battery supply
 
@@ -34,13 +34,14 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - The Arduino Uno is powered via jumper wires from its VIN GPIO pin through a 6 V source (4 1.5 V AA batteries connected in series with a battery holder) to an onboard 5 V voltage regulator, which safely drops the voltage through the microcontroller to ground
 - The TB6612FNG driver connects to the 2 DC motors and microcontroller, with its high-voltage pins carefully isolated from the logic pins to prevent shorts
 - The HM-10 communicates with the Arduino Uno using jumper wires between RX and TX pins. It provides the wireless connection between the microcontroller and smartphone using BLE. Because its logic was designed for 3.3 V signals instead of 5 V, the circuit required a voltage divider (1k & 2k for a 2/3 divider) on the Arduino's TX signal
-- Most of the breadboard was utilized during circuit assembly due to its size limitation (170 points), so the wires were kept as short as possible to save space.
+- Most of the breadboard was utilized during circuit assembly due to its size limitation (170 points), so the wires were kept as compact as possible to save space (see [`20261224_095857.jpg
+`](20261224_095857.jpg))
 - All LEDs had current-limiting resistors in series to prevent burnouts. The RGB LEDs were connected to pins A1, A2, and A3. The others used pins A0, 13, and VIN, with the different types in parallel so they all had enough voltage to light up 
 
 
 ## Controls
 
-- Holding the phone horizontally, on the Arduino Control RC app, I mapped the emulated PlayStation controller so the right joystick steers and drives the buggy simultaneously
+- Holding the phone horizontally, on the Arduino Control RC app, I mapped the emulated PlayStation controller inputs to Bluetooth commands (single letters) so the right joystick steers and drives the buggy simultaneously  (see [`Screenshot_20261231_182033_Arduino_Control_RC[1].jpg`](Screenshot_20261231_182033_Arduino_Control_RC[1].jpg))
 - 8 directional inputs are possible on the right joystick, with 7 modes of control: Forward, Backwards, Left, Right, Left Tilt, Right Tilt, and Stop (no direction). The joystick smoothly transitions between states for fluid handling
 - With the left joystick, the RGB LEDs can be toggled into an off or pure white state using any direction
 - The RGB LEDs indicate modes of operation, so the user knows what inputs they send to the buggy while steering
