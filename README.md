@@ -44,8 +44,8 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - The Arduino Uno is powered via jumper wires from its VIN GPIO pin through a 6 V source (4 1.5 V AA batteries connected in series with a battery holder) to an onboard 5 V voltage regulator, which safely drops the voltage through the microcontroller to ground
 - The TB6612FNG driver connects to the 2 DC motors and microcontroller, with its high-voltage pins carefully isolated from the logic pins to prevent shorts
 - The HM-10 communicates with the Arduino Uno using jumper wires between RX and TX pins. It provides the wireless connection between the microcontroller and smartphone using BLE. Because its logic was designed for 3.3 V signals instead of 5 V, the circuit required a voltage divider (1k & 2k for a 2/3 divider) on the Arduino's TX signal
-- Most of the breadboard was utilized during circuit assembly due to its size limitation (170 points), so the wires were kept as compact as possible to save space (see [`20261224_095857.jpg
-`](20261224_095857.jpg))
+- Most of the breadboard was utilized during circuit assembly due to its size limitation (170 points), so the wires were kept as compact as possible to save space (see [`20261224_095857.jpg`](20261224_095857.jpg))
+- Another limitation of the design was the 6 V power for two DC motors and the rest of the electronics. The motor speed was calibrated so the buggy's battery life wouldn't be too low, while maintaining a sufficient speed
 - All LEDs had current-limiting resistors in series to prevent burnouts. The RGB LEDs were connected to pins A1, A2, and A3. The others used pins A0, 13, and VIN, with the different types in parallel so they all had enough voltage to light up 
 
 
@@ -67,4 +67,11 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - All relevant photos are in this repository
 - This buggy competed against at least 16 others in a soccer/football tournament-style event and came 1st
 A demo is available to watch using the link below:
-https://www.youtube.com/shorts/qMI9LF7b580
+- https://www.youtube.com/shorts/qMI9LF7b580
+
+## Experience Gained
+
+- A deeper understanding of motor control and power conservation through PWM calibration
+- Integrating a Bluetooth module with a microcontroller
+- Developing C++ code to send Bluetooth commands between devices
+  
