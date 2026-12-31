@@ -56,7 +56,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - With the left joystick, the RGB LEDs can be toggled into an off or pure white state using any direction
 - The RGB LEDs indicate modes of operation, so the user knows what inputs they send to the buggy while steering
   
-- ## Code and Development (Arduino IDE)
+## Code and Development (Arduino IDE)
 
 - "buggy.ino" is the C++ program running on the Arduino Uno, available in [`buggy.ino`](buggy.ino)
 - The program reads the BLE inputs sent to the Arduino through the HM-10 and maps them to the rear lights and motor driver output (using PWM)
