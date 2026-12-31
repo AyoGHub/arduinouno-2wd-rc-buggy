@@ -66,7 +66,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 
 - All relevant photos are in this repository
 - This buggy competed against at least 16 others in a soccer/football tournament-style event and came 1st
-A demo is available to watch using the link below:
+- A demo is available to watch using the link below:
 - https://www.youtube.com/shorts/qMI9LF7b580
 
 ## Experience Gained
