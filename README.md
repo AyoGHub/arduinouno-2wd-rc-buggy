@@ -9,7 +9,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - 2 rear RGB indicator lights that change color depending on the control input, which can also be toggled off or on (+ pure white and ambient rainbow states)
 - 1 blue overhead LED, 1 white rear central LED, and 4 frontal headlights (2 white, 2 blue) with enough power to illuminate surfaces over 3 m away
 - Detachable frontal wooden delivery basket (3 x 3 x 3 cm) for carrying small loads
-- "Arduino Control RC" app on an Android smartphone provides wireless Bluetooth control with the integrated HM-10 module.
+- "Arduino Control RC" app on an Android smartphone provides wireless Bluetooth control with the integrated HM-10 module
 - 6 V battery supply
 
 ## Hardware
@@ -35,7 +35,7 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 - The TB6612FNG driver connects to the 2 DC motors and microcontroller, with its high-voltage pins carefully isolated from the logic pins to prevent shorts
 - The HM-10 communicates with the Arduino Uno using jumper wires between RX and TX pins. It provides the wireless connection between the microcontroller and smartphone using BLE. Because its logic was designed for 3.3 V signals instead of 5 V, the circuit required a voltage divider (1k & 2k for a 2/3 divider) on the Arduino's TX signal
 - Most of the breadboard was utilized during circuit assembly due to its size limitation (170 points), so the wires were kept as short as possible to save space.
-- All LEDs had current-limiting resistors in series to prevent burnouts. The RGB LEDs were connected to pins A1, A2, and A3. The others used pins A0, 13, and VIN, with the different types in parallel so they all had enough voltage to light up. 
+- All LEDs had current-limiting resistors in series to prevent burnouts. The RGB LEDs were connected to pins A1, A2, and A3. The others used pins A0, 13, and VIN, with the different types in parallel so they all had enough voltage to light up 
 
 
 ## Controls
