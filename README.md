@@ -73,5 +73,5 @@ A Bluetooth-controlled 2WD RC buggy that implements the Arduino Uno microcontrol
 
 - A deeper understanding of motor control and power conservation through PWM calibration
 - Integrating a Bluetooth module with a microcontroller to send Bluetooth commands between devices
-- Developing C++ code that provides functionality for the 2 RGB LEDs
+- Developing C++ code that provides functionality for RGB LEDs
   
